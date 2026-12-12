@@ -25,6 +25,19 @@ Website: [theeventapp.ai](https://theeventapp.ai)
 - AI takes the busywork, so people can have the conversation.
 - Each company's data stays its own. It was built security first.
 
+## The content lab
+
+**A booth's best pitch, made once and seen by everyone who stops by.**
+
+Most booth messaging lives in one rep's head. The content lab puts the approved version on every attendee's phone, as a short video before they enter the giveaway. Attendees can skip it.
+
+- **Start from what you already have.** Your website, your slides or a few notes. AI drafts the video; you edit and approve it. Nothing goes out by itself.
+- **One message, or one per role.** An engineer and a VP can each see why it matters to them.
+- **See how it landed.** How many started, how many finished, which roles watched, and how many went on to book time.
+- **For organizers too.** Sponsors get a content lab with their booth, and organizers have their own.
+
+For marketing teams, it is a reason to look at Event on its own.
+
 ## Status
 
 Private beta, by invitation.
